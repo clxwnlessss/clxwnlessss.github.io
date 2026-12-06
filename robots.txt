@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://autorejoin.shop/sitemap.xml
